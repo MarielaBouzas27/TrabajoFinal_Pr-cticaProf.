@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Clientes</h2>
+<a class="btn btn-success mb-3" href="{% url 'clientes:create' %}">Nuevo Cliente</a>
+<table class="table table-bordered">
+  <thead>
+    <tr><th>Nombre</th><th>Apellido</th><th>Documento</th><th>Email</th><th>Acciones</th></tr>
+  </thead>
+  <tbody>
+    {% for obj in object_list %}
+    <tr>
+      <td>{{ obj.nombre }}</td><td>{{ obj.apellido }}</td><td>{{ obj.documento }}</td><td>{{ obj.email }}</td>
+      <td>
+        <a href="{% url 'clientes:update' obj.pk %}"><i class="fas fa-edit"></i></a>
+        <a href="{% url 'clientes:delete' obj.pk %}"><i class="fas fa-trash"></i></a>
+      </td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

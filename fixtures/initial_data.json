@@ -1,0 +1,408 @@
+[
+  {
+    "model": "productos.producto",
+    "pk": 1,
+    "fields": {
+      "nombre": "Pizza Muzarella",
+      "sku": "P001",
+      "precio": "1500.00",
+      "stock": 50
+    }
+  },
+  {
+    "model": "productos.producto",
+    "pk": 2,
+    "fields": {
+      "nombre": "Pizza Napolitana",
+      "sku": "P002",
+      "precio": "1800.00",
+      "stock": 30
+    }
+  },
+  {
+    "model": "productos.producto",
+    "pk": 3,
+    "fields": {
+      "nombre": "Pizza Fugazza",
+      "sku": "P003",
+      "precio": "1600.00",
+      "stock": 20
+    }
+  },
+  {
+    "model": "productos.producto",
+    "pk": 4,
+    "fields": {
+      "nombre": "Pizza Calabresa",
+      "sku": "P004",
+      "precio": "1900.00",
+      "stock": 25
+    }
+  },
+  {
+    "model": "productos.producto",
+    "pk": 5,
+    "fields": {
+      "nombre": "Pizza Jamón y Morrones",
+      "sku": "P005",
+      "precio": "2000.00",
+      "stock": 15
+    }
+  },
+  {
+    "model": "productos.producto",
+    "pk": 6,
+    "fields": {
+      "nombre": "Pizza Palmitos",
+      "sku": "P006",
+      "precio": "2100.00",
+      "stock": 10
+    }
+  },
+  {
+    "model": "productos.producto",
+    "pk": 7,
+    "fields": {
+      "nombre": "Pizza Huevo y Panceta",
+      "sku": "P007",
+      "precio": "2200.00",
+      "stock": 12
+    }
+  },
+  {
+    "model": "productos.producto",
+    "pk": 8,
+    "fields": {
+      "nombre": "Pizza Roquefort",
+      "sku": "P008",
+      "precio": "2300.00",
+      "stock": 8
+    }
+  },
+  {
+    "model": "productos.producto",
+    "pk": 9,
+    "fields": {
+      "nombre": "Pizza Champiñones",
+      "sku": "P009",
+      "precio": "2000.00",
+      "stock": 18
+    }
+  },
+  {
+    "model": "productos.producto",
+    "pk": 10,
+    "fields": {
+      "nombre": "Pizza Cuatro Quesos",
+      "sku": "P010",
+      "precio": "2400.00",
+      "stock": 14
+    }
+  },
+  {
+    "model": "productos.producto",
+    "pk": 11,
+    "fields": {
+      "nombre": "Pizza Anchoas",
+      "sku": "P011",
+      "precio": "2500.00",
+      "stock": 5
+    }
+  },
+  {
+    "model": "productos.producto",
+    "pk": 12,
+    "fields": {
+      "nombre": "Pizza Provenzal",
+      "sku": "P012",
+      "precio": "1700.00",
+      "stock": 22
+    }
+  },
+  {
+    "model": "productos.producto",
+    "pk": 13,
+    "fields": {
+      "nombre": "Pizza Rúcula y Jamón",
+      "sku": "P013",
+      "precio": "2600.00",
+      "stock": 9
+    }
+  },
+  {
+    "model": "productos.producto",
+    "pk": 14,
+    "fields": {
+      "nombre": "Pizza Bbq Chicken",
+      "sku": "P014",
+      "precio": "2700.00",
+      "stock": 11
+    }
+  },
+  {
+    "model": "productos.producto",
+    "pk": 15,
+    "fields": {
+      "nombre": "Pizza Mariscos",
+      "sku": "P015",
+      "precio": "3000.00",
+      "stock": 6
+    }
+  },
+  {
+    "model": "productos.producto",
+    "pk": 16,
+    "fields": {
+      "nombre": "Pizza Tres Quesos",
+      "sku": "P016",
+      "precio": "2350.00",
+      "stock": 13
+    }
+  },
+  {
+    "model": "productos.producto",
+    "pk": 17,
+    "fields": {
+      "nombre": "Pizza Vegana",
+      "sku": "P017",
+      "precio": "2200.00",
+      "stock": 7
+    }
+  },
+  {
+    "model": "productos.producto",
+    "pk": 18,
+    "fields": {
+      "nombre": "Pizza Hawaiana",
+      "sku": "P018",
+      "precio": "2150.00",
+      "stock": 16
+    }
+  },
+  {
+    "model": "productos.producto",
+    "pk": 19,
+    "fields": {
+      "nombre": "Pizza Pepperoni",
+      "sku": "P019",
+      "precio": "2400.00",
+      "stock": 20
+    }
+  },
+  {
+    "model": "productos.producto",
+    "pk": 20,
+    "fields": {
+      "nombre": "Pizza Salmón",
+      "sku": "P020",
+      "precio": "2800.00",
+      "stock": 4
+    }
+  },
+  {
+    "model": "productos.producto",
+    "pk": 21,
+    "fields": {
+      "nombre": "Pizza Margarita",
+      "sku": "P021",
+      "precio": "1950.00",
+      "stock": 19
+    }
+  },
+  {
+    "model": "productos.producto",
+    "pk": 22,
+    "fields": {
+      "nombre": "Pizza Bacon",
+      "sku": "P022",
+      "precio": "2500.00",
+      "stock": 12
+    }
+  },
+  {
+    "model": "productos.producto",
+    "pk": 23,
+    "fields": {
+      "nombre": "Pizza Ajo",
+      "sku": "P023",
+      "precio": "1800.00",
+      "stock": 21
+    }
+  },
+  {
+    "model": "productos.producto",
+    "pk": 24,
+    "fields": {
+      "nombre": "Pizza Brocoli",
+      "sku": "P024",
+      "precio": "2100.00",
+      "stock": 17
+    }
+  },
+  {
+    "model": "productos.producto",
+    "pk": 25,
+    "fields": {
+      "nombre": "Pizza Completa",
+      "sku": "P025",
+      "precio": "3200.00",
+      "stock": 3
+    }
+  },
+  {
+    "model": "clientes.cliente",
+    "pk": 1,
+    "fields": {
+      "nombre": "Juan",
+      "apellido": "Pérez",
+      "documento": "12345678",
+      "email": "juan@test.com",
+      "telefono": "123456789",
+      "direccion": "Calle 1 123"
+    }
+  },
+  {
+    "model": "clientes.cliente",
+    "pk": 2,
+    "fields": {
+      "nombre": "María",
+      "apellido": "González",
+      "documento": "23456789",
+      "email": "maria@test.com",
+      "telefono": "234567890",
+      "direccion": "Calle 2 456"
+    }
+  },
+  {
+    "model": "clientes.cliente",
+    "pk": 3,
+    "fields": {
+      "nombre": "Carlos",
+      "apellido": "López",
+      "documento": "34567890",
+      "email": "carlos@test.com",
+      "telefono": "345678901",
+      "direccion": "Calle 3 789"
+    }
+  },
+  {
+    "model": "clientes.cliente",
+    "pk": 4,
+    "fields": {
+      "nombre": "Ana",
+      "apellido": "Martínez",
+      "documento": "45678901",
+      "email": "ana@test.com",
+      "telefono": "456789012",
+      "direccion": "Calle 4 012"
+    }
+  },
+  {
+    "model": "clientes.cliente",
+    "pk": 5,
+    "fields": {
+      "nombre": "Pedro",
+      "apellido": "Rodríguez",
+      "documento": "56789012",
+      "email": "pedro@test.com",
+      "telefono": "567890123",
+      "direccion": "Calle 5 345"
+    }
+  },
+  {
+    "model": "clientes.cliente",
+    "pk": 6,
+    "fields": {
+      "nombre": "Laura",
+      "apellido": "Fernández",
+      "documento": "67890123",
+      "email": "laura@test.com",
+      "telefono": "678901234",
+      "direccion": "Calle 6 678"
+    }
+  },
+  {
+    "model": "clientes.cliente",
+    "pk": 7,
+    "fields": {
+      "nombre": "Diego",
+      "apellido": "Sánchez",
+      "documento": "78901234",
+      "email": "diego@test.com",
+      "telefono": "789012345",
+      "direccion": "Calle 7 901"
+    }
+  },
+  {
+    "model": "clientes.cliente",
+    "pk": 8,
+    "fields": {
+      "nombre": "Lucía",
+      "apellido": "Ramírez",
+      "documento": "89012345",
+      "email": "lucia@test.com",
+      "telefono": "890123456",
+      "direccion": "Calle 8 234"
+    }
+  },
+  {
+    "model": "clientes.cliente",
+    "pk": 9,
+    "fields": {
+      "nombre": "Martín",
+      "apellido": "Torres",
+      "documento": "90123456",
+      "email": "martin@test.com",
+      "telefono": "901234567",
+      "direccion": "Calle 9 567"
+    }
+  },
+  {
+    "model": "clientes.cliente",
+    "pk": 10,
+    "fields": {
+      "nombre": "Sofía",
+      "apellido": "Vega",
+      "documento": "01234567",
+      "email": "sofia@test.com",
+      "telefono": "012345678",
+      "direccion": "Calle 10 890"
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 1,
+    "fields": {
+      "username": "admin1",
+      "password": "pbkdf2_sha256$600000$VLjMiRq1B2NL1oYPiWfGhb$XxQoYjXEG3KpS3F1h6j2PzCu2pQ8g2z6Z7q8Y9a0b1c=",
+      "is_superuser": true,
+      "is_staff": true,
+      "is_active": true,
+      "date_joined": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 2,
+    "fields": {
+      "username": "admin2",
+      "password": "pbkdf2_sha256$600000$VLjMiRq1B2NL1oYPiWfGhb$XxQoYjXEG3KpS3F1h6j2PzCu2pQ8g2z6Z7q8Y9a0b1c=",
+      "is_superuser": true,
+      "is_staff": true,
+      "is_active": true,
+      "date_joined": "2025-01-01T00:00:00Z"
+    }
+  },
+  {
+    "model": "auth.user",
+    "pk": 3,
+    "fields": {
+      "username": "admin3",
+      "password": "pbkdf2_sha256$600000$VLjMiRq1B2NL1oYPiWfGhb$XxQoYjXEG3KpS3F1h6j2PzCu2pQ8g2z6Z7q8Y9a0b1c=",
+      "is_superuser": true,
+      "is_staff": true,
+      "is_active": true,
+      "date_joined": "2025-01-01T00:00:00Z"
+    }
+  }
+]

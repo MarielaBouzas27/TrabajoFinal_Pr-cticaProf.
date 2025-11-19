@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+{% load crispy_forms_tags %}
+
+{% block content %}
+<div class="login-wrapper">
+  <div class="login-card">
+    <div class="login-header">
+      <h1 class="login-title">INVENTARIO PIZZERÍA</h1>
+      <p class="login-subtitle">Sistema de ventas y stock</p>
+    </div>
+
+    <form method="post" class="login-form">
+      {% csrf_token %}
+      {{ form|crispy }}
+      <button type="submit" class="btn-login">INICIAR SESIÓN</button>
+    </form>
+
+    <div class="login-footer">
+      <a href="#">¿Olvidaste tu contraseña?</a>
+    </div>
+  </div>
+
+  <!-- Cartel GRACIAS@PROFE_LUIS -->
+  <div class="gracias-cartel">
+    <p>GRACIAS @PROFE_LUIS POR TUS ENSEÑANZAS Y BUENA ONDA!</p>
+  </div>
+</div>
+{% endblock %}  

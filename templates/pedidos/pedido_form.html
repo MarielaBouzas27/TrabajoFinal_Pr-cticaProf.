@@ -1,0 +1,128 @@
+{% extends 'base.html' %}
+{% load crispy_forms_tags %}
+
+{% block title %}Nuevo Pedido{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1 class="mb-4"><i class="fas fa-plus-circle"></i> Crear Nuevo Pedido</h1>
+    
+    <!-- ✅ IMPORTANTE: Con "novalidate" en el form le decimos al navegador q no se encargue de hacer la validacion del form, ya que la hacemos nosotros -->
+    <form method="post" id="pedidoForm" novalidate> 
+        {% csrf_token %}
+        
+        <!-- Formulario Principal -->
+        <div class="card mb-4">
+            <div class="card-header bg-primary text-white">
+                <h5 class="mb-0"><i class="fas fa-user"></i> Datos del Cliente</h5>
+            </div>
+            <div class="card-body">
+                {% crispy form %}
+                
+                <!-- ✅ MOSTRAR ERRORES DEL FORM PRINCIPAL -->
+                {% if form.non_field_errors %}
+                    <div class="alert alert-danger mt-2">
+                        {{ form.non_field_errors }}
+                    </div>
+                {% endif %}
+            </div>
+        </div>
+        
+        <!-- Formset -->
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h5 class="mb-0"><i class="fas fa-list"></i> Ingredientes / Productos</h5>
+            </div>
+            <div class="card-body">
+                {{ formset.management_form }}
+                
+                <!-- ✅ ERRORES GENERALES DEL FORMSET -->
+                {% if formset.non_form_errors %}
+                    <div class="alert alert-danger">
+                        <strong>Errores generales:</strong> {{ formset.non_form_errors }}
+                    </div>
+                {% endif %}
+                
+                <table class="table table-bordered" id="items-table">
+                    <thead class="thead-light">
+                        <tr>
+                            <th>Ingrediente *</th>
+                            <th style="width: 120px">Cantidad *</th>
+                            <th style="width: 150px">Precio Unit. *</th>
+                            <th style="width: 80px">Eliminar</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for item_form in formset %}
+                        <tr class="item-row">
+                            <td>
+                                {{ item_form.ingrediente }}
+                                <!-- ✅ ERRORES DE CADA CAMPO (visibles) -->
+                                {% if item_form.ingrediente.errors %}
+                                    <div class="text-danger small">{{ item_form.ingrediente.errors }}</div>
+                                {% endif %}
+                            </td>
+                            <td>
+                                {{ item_form.cantidad }}
+                                {% if item_form.cantidad.errors %}
+                                    <div class="text-danger small">{{ item_form.cantidad.errors }}</div>
+                                {% endif %}
+                            </td>
+                            <td>
+                                {{ item_form.precio_unitario }}
+                                {% if item_form.precio_unitario.errors %}
+                                    <div class="text-danger small">{{ item_form.precio_unitario.errors }}</div>
+                                {% endif %}
+                            </td>
+                            <td class="text-center">
+                                {% if item_form.DELETE %}
+                                    {{ item_form.DELETE }}
+                                {% endif %}
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+                
+                <button type="button" class="btn btn-sm btn-info" onclick="addItem()">
+                    <i class="fas fa-plus"></i> Agregar Ingrediente
+                </button>
+            </div>
+        </div>
+        
+        <!-- ✅ BOTÓN DE SUBMIT (DENTRO DEL FORM, TIPO SUBMIT) -->
+        <div class="mt-4">
+            <button type="submit" class="btn btn-success btn-lg">
+                <i class="fas fa-save"></i> Guardar Pedido
+            </button>
+            <a href="{% url 'pedido_list' %}" class="btn btn-secondary btn-lg">
+                Cancelar
+            </a>
+        </div>
+    </form>
+</div>
+
+<script>
+// JavaScript para agregar filas
+function addItem() {
+    const tbody = document.querySelector('#items-table tbody');
+    const firstRow = tbody.querySelector('.item-row');
+    const newRow = firstRow.cloneNode(true);
+    
+    // Limpiar valores
+    newRow.querySelectorAll('input').forEach(input => {
+        input.value = '';
+        if (input.type === 'checkbox') input.checked = false;
+    });
+    
+    // Limpiar errores
+    newRow.querySelectorAll('.text-danger').forEach(error => error.remove());
+    
+    tbody.appendChild(newRow);
+    
+    // Actualizar contador
+    const totalForms = document.querySelector('[name="items-TOTAL_FORMS"]');
+    totalForms.value = parseInt(totalForms.value) + 1;
+}
+</script>
+{% endblock %}

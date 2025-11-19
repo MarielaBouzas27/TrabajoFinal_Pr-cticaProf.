@@ -1,0 +1,70 @@
+{% extends 'base.html' %}
+{% load crispy_forms_tags %}
+
+{% block title %}Detalle del Pedido #{{ pedido.id }}{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1 class="mb-4"><i class="fas fa-pizza-slice"></i> Detalle del Pedido #{{ pedido.id }}</h1>
+    
+    <!-- Datos del Pedido -->
+    <div class="card mb-4">
+        <div class="card-header bg-primary text-white">
+            <h5 class="mb-0"><i class="fas fa-user"></i> Datos del Cliente</h5>
+        </div>
+        <div class="card-body">
+            <p><strong>Cliente:</strong> {{ pedido.cliente }}</p>
+            <p><strong>Teléfono:</strong> {{ pedido.telefono }}</p>
+            <p><strong>Fecha:</strong> {{ pedido.fecha|date:"d/m/Y H:i" }}</p>
+            <p><strong>Total:</strong> <span class="text-success font-weight-bold">${{ pedido.total|floatformat:2 }}</span></p>
+        </div>
+    </div>
+    
+    <!-- Items del Pedido -->
+    <div class="card">
+        <div class="card-header bg-success text-white">
+            <h5 class="mb-0"><i class="fas fa-list"></i> Items del Pedido ({{ pedido.items.count }})</h5>
+        </div>
+        <div class="card-body p-0">
+            {% if pedido.items.all %}
+            <table class="table table-striped mb-0">
+                <thead class="thead-light">
+                    <tr>
+                        <th>Ingrediente</th>
+                        <th class="text-center">Cantidad</th>
+                        <th class="text-right">Precio Unit.</th>
+                        <th class="text-right">Subtotal</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for item in pedido.items.all %}
+                    <tr>
+                        <td>{{ item.ingrediente }}</td>
+                        <td class="text-center">{{ item.cantidad }}</td>
+                        <td class="text-right">${{ item.precio_unitario|floatformat:2 }}</td>
+                        <td class="text-right font-weight-bold">${{ item.subtotal|floatformat:2 }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+                <tfoot>
+                    <tr class="table-success">
+                        <td colspan="3" class="text-right font-weight-bold">TOTAL:</td>
+                        <td class="text-right font-weight-bold">${{ pedido.total|floatformat:2 }}</td>
+                    </tr>
+                </tfoot>
+            </table>
+            {% else %}
+            <div class="p-4">
+                <div class="alert alert-warning">No hay items registrados en este pedido.</div>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+    
+    <div class="mt-4">
+        <a href="{% url 'pedido_list' %}" class="btn btn-secondary btn-lg">
+            <i class="fas fa-arrow-left"></i> Volver a la lista
+        </a>
+    </div>
+</div>
+{% endblock %}

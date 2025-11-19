@@ -1,0 +1,8 @@
+asgiref==3.10.0
+crispy-bootstrap4==2025.6
+Django==5.2.8
+django-crispy-forms==2.5
+sqlparse==0.5.3
+psycopg2-binary==2.9.9
+WeasyPrint==61.2
+django-allauth==0.63.3

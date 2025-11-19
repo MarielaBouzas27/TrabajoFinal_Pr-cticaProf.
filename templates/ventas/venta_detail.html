@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Venta {{ object.codigo }}</h2>
+<p><strong>Cliente:</strong> {{ object.cliente }}</p>
+<p><strong>Fecha:</strong> {{ object.fecha|date:"d/m/Y H:i" }}</p>
+<p><strong>Total:</strong> ${{ object.total }}</p>
+
+<h4>Items</h4>
+<table class="table table-bordered">
+  <thead><tr><th>Producto</th><th>Cantidad</th><th>Precio Unitario</th><th>Subtotal</th></tr></thead>
+  <tbody>
+    {% for item in object.items.all %}
+    <tr>
+      <td>{{ item.producto }}</td><td>{{ item.cantidad }}</td><td>${{ item.precio_unitario }}</td><td>${{ item.subtotal }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+<a class="btn btn-secondary" href="{% url 'ventas:list' %}">Volver</a>
+{% endblock %}

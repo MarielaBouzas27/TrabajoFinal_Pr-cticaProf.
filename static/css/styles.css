@@ -1,0 +1,182 @@
+/* ===== LOGIN PIZZERÍA STYLE ===== */
+.login-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #d32f2f 0%, #ffc107 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  font-family: 'Bebas Neue', cursive;
+  overflow: hidden;
+}
+
+.login-card {
+  background: #111;
+  color: #ffc107;
+  padding: 50px 60px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,.5);
+  text-align: center;
+  z-index: 2;
+  animation: fadeInCard 1s ease-out;
+}
+
+.login-header {
+  margin-bottom: 30px;
+}
+
+.login-title {
+  font-size: 3.5rem;
+  letter-spacing: 4px;
+  text-shadow: 3px 3px 0 #000;
+  margin: 0;
+}
+
+.login-subtitle {
+  font-size: 1.3rem;
+  letter-spacing: 2px;
+  margin-top: 5px;
+  color: #fff;
+}
+
+.login-form {
+  margin-bottom: 20px;
+}
+
+.btn-login {
+  background: #ffc107;
+  color: #111;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 40px;
+  font-size: 1.4rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all .3s ease;
+}
+
+.btn-login:hover {
+  background: #cfc7c7;
+  transform: scale(1.05);
+}
+
+.login-footer a {
+  color: #ffc107;
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.login-footer a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Cartel GRACIAS@PROFE_LUIS ===== */
+.gracias-cartel {
+  position: absolute;
+  bottom: 30px;
+  right: 30px;
+  background: #111;
+  color: #ffc107;
+  padding: 15px 25px;
+  border-radius: 10px;
+  font-size: 1.8rem;
+  letter-spacing: 3px;
+  font-weight: bold;
+  box-shadow: 0 10px 20px rgba(0,0,0,.4);
+  animation: slideIn 1.5s ease-out;
+  z-index: 1;
+}
+
+@keyframes fadeInCard {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(100px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+/* ===== HOME BIENVENIDA ===== */
+.home-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #d32f2f, #ffc107);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Bebas Neue', cursive;
+}
+
+.home-card {
+  background: #111;
+  color: #ffc107;
+  padding: 60px 80px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,.5);
+}
+
+.home-title {
+  font-size: 4rem;
+  letter-spacing: 4px;
+  text-shadow: 3px 3px 0 #000;
+  margin: 0;
+}
+
+.home-subtitle {
+  font-size: 1.5rem;
+  margin-top: 10px;
+  color: #f5f1f1;
+}
+
+.btn-home {
+  background: #ffc107;
+  color: #111;
+  padding: 15px 40px;
+  border-radius: 30px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 30px;
+  transition: all .3s ease;
+}
+
+.btn-home:hover {
+  background: #fff;
+  transform: scale(1.05);
+}
+
+/* ===== BOTÓN INGRESAR CENTRADO Y BLANCO ===== */
+.btn-ingreso {
+    background: #ffffff;
+    color: #111;
+    padding: 20px 60px;
+    border-radius: 50px;
+    font-size: 2.2rem;
+    font-weight: bold;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    box-shadow: 0 15px 30px rgba(0,0,0,.3);
+    transition: all .3s ease;
+    display: inline-block;
+    margin: 40px auto 0;
+    border: none;
+    cursor: pointer;
+}
+
+
+.btn-ingreso:hover {
+    background: #f5f5f5;
+    transform: scale(1.05);
+    box-shadow: 0 20px 40px rgba(0,0,0,.4);
+}
+
+
+.btn-ingreso:active {
+    background: #e0e0e0;
+    transform: scale(0.98);
+    box-shadow: 0 10px 20px rgba(0,0,0,.2);
+}

@@ -1,0 +1,96 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+<style>
+/* --------- ESCENA 3D --------- */
+.home-bg-3d {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #a6755eff, #ad9f8eff);
+  perspective: 1200px;          /* activa 3D */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Pizzas flotantes 3D */
+.pizza-float {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Ctext x='50%25' y='50%25' font-size='100' text-anchor='middle' dominant-baseline='central' opacity='.9'%3E🍕%3C/text%3E%3C/svg%3E") center/contain no-repeat;
+  filter: drop-shadow(0 10px 20px rgba(0,0,0,.4));
+  animation: float 6s ease-in-out infinite;
+}
+.pizza-float:nth-child(1) { top: 10%; left: 10%; animation-delay: 0s; }
+.pizza-float:nth-child(2) { top: 20%; right: 15%; animation-delay: 1s; }
+.pizza-float:nth-child(3) { bottom: 15%; left: 20%; animation-delay: 2s; }
+.pizza-float:nth-child(4) { bottom: 10%; right: 10%; animation-delay: 3s; }
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotateX(0) rotateY(0); }
+  50% { transform: translateY(-25px) rotateX(10deg) rotateY(10deg); }
+}
+
+/* Plataforma 3D para botones */
+.plataforma {
+  transform-style: preserve-3d;
+  transform: rotateX(15deg) rotateY(-5deg);
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Botones 3D */
+.btn-3d {
+  background: #fff;
+  color: #5e3216;
+  padding: 20px 40px;
+  border-radius: 50px;
+  font-size: 1.6rem;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow:
+    0 8px 0 #ccc,
+    0 12px 20px rgba(0,0,0,.3);
+  transform: translateZ(20px);
+  transition: all .2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.btn-3d:hover {
+  transform: translateZ(30px) translateY(-5px);
+  box-shadow:
+    0 12px 0 #bbb,
+    0 20px 30px rgba(0,0,0,.4);
+}
+
+.btn-3d:active {
+  transform: translateZ(10px) translateY(4px);
+  box-shadow:
+    0 4px 0 #e4dcdcff,
+    0 8px 15px rgba(0,0,0,.3);
+}
+</style>
+
+<div class="home-bg-3d">
+  <!-- Pizzas flotantes 3D -->
+  <div class="pizza-float"></div>
+  <div class="pizza-float"></div>
+  <div class="pizza-float"></div>
+  <div class="pizza-float"></div>
+
+  <!-- Botones sobre plataforma 3D -->
+  <div class="plataforma">
+    <a href="{% url 'productos:list' %}" class="btn-3d">🧾<span>Productos</span></a>
+    <a href="{% url 'clientes:list' %}" class="btn-3d">👥<span>Clientes</span></a>
+    <a href="{% url 'ventas:list' %}" class="btn-3d">💰<span>Ventas</span></a>
+    <a href="{% url 'account_login' %}" class="btn-3d">🔐<span>Ingresar</span></a>
+  </div>
+</div>
+{% endblock %}
